@@ -6,7 +6,7 @@
 
 </div>
 
-*"McSkidy stops and takes a deep breath. She has managed to regain access to her SOC (Security Operations Centre), but it seems her worries were true... she's HOME ALONE! With everyone gone, she would[...]
+*"McSkidy stops and takes a deep breath. She has managed to regain access to her SOC (Security Operations Centre), but it seems her worries were true... she's HOME ALONE! With everyone gone, she would expect the cyberspace across Wareville to be silent, but that's not quite the case. From her SOC she has detected signs that she's not quite alone here. This could mean either one of her townspeople also did not fall for the suspicious holiday offer, or... we have an unwanted guest in Wareville. One that means the town harm, and McSkidy is the only one able to stand in their way. Time to get your detective hat on, or a Santa hat if you wish; it is Christmas after all. Whatever you're sporting on your head, it's time to put it to use and figure out who's active by assessing User Accounts. However, before we discuss user accounts we must first understand operating systems."*
 
 ---
 
@@ -53,7 +53,7 @@
 </div>
 
 **Artefacts**
-- Unusual login - 18:00 30/Nov/2026 (Wareville login) -  08:00 1/Dec/26 (McSkidy)
+- Unusual login - 18:00 30/Nov/2026 (Wareville log out) -  08:00 1/Dec/26 (McSkidy)
 - 01/12/2026 03:12:47 - Mal-Account login
 - An Admin account created An unknown user : betti_user - 29/11/2026 23:47:36
 - After account creation unknown user logs in. - 29/11/2026 23:52:10 
