@@ -2,6 +2,7 @@ The Story
 
 **McSkidy stops and takes a deep breath. She has managed to regain access to her SOC (Security Operations Centre), but it seems her worries were true... she's HOME ALONE! With everyone gone, she would expect the cyberspace across Wareville to be silent, but that's not quite the case. From her SOC she has detected signs that she's not quite alone here. This could mean either one of her townspeople also did not fall for the suspicious holiday offer, or... we have an unwanted guest in Wareville. One that means the town harm, and McSkidy is the only one able to stand in their way. Time to get your detective hat on, or a Santa hat if you wish; it is Christmas after all. Whatever you're sporting on your head, it's time to put it to use and figure out who's active by assessing User Accounts. However, before we discuss user accounts we must first understand operating systems.**
 
+![The Story](images/The%20Story%201.png)
 
 - **Question 1** What tell the Hardware what to do 
 - Ans : Operating system
@@ -18,18 +19,26 @@ The Story
 - **Question 5** Who is the Employee of the Month?
 - Ans : Vihari
 
+![Employee of the Month](images/Employee%20of%20the%20Month.png)
+
 - **Question 6** Who is the new intern?
 
 - Ans : Buzz
 
+![The New Intern](images/The%20New%20intern.png)
+
 - **Question 7** What is the flag you receive after disabling the imposter's account?
 - Ans : THM
+
+![Disabling suspicious account](images/disabling%20sus%20account.png)
+
+![Flag](images/flag.png)
+
 **Artefacts**
 - Unusual login - 18:00 30/Nov/2026 (Wareville login) -  08:00 1/Dec/26 (McSkidy)
 - 01/12/2026 03:12:47 - Mal-Account login
 - An Admin account created An unknown user : betti_user - 29/11/2026 23:47:36
 - After account creation unknown user logs in. - 29/11/2026 23:52:10 
-
 
 
 
